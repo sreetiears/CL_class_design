@@ -16,14 +16,14 @@ typedef struct{
     char status[32]; // 状态。直接存“正常”或“（原因）”
 } Flight;
 
-extern Flight Flights[MAX_FLIGHTS];
+extern Flight flights[MAX_FLIGHTS];
 extern int flight_cont;
 
 // global base tools
 
 void init_flight(void); // 自动导入航班信息
 void print_header(void); // 打印表头与分界线
-int find_flight(const char *flight_nob); // 按航班号在数组找
+int find_flight(const char *flight_nob); // 按航班号在数组找,输入航班信息，返回数组下标
 void print_flight(int index); // 打印flight[index]
 
 // 录入与浏览
