@@ -1,0 +1,16 @@
+# 编译产物
+*.o
+*.exe
+*.out
+flight_system
+build/
+
+
+# IDE 与 系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 文档
+docs/
