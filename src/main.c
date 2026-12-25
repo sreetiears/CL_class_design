@@ -42,19 +42,18 @@ int find_flight(const char *flight_nob) {
       return i;
     }
 
-    return -1;
   }
+  return -1;
 }
 
 // 打印某航班
 void print_flight(int index) {
-  Flight *f_point = &flight[index];
-  printf("%-8s %-8s %-8s %-8s %-8s %-8s %-8d %-8d %-8d %s\n",
-         Flights[index].flight_nob, Flights[index].origin,
-         Flights[index].destination, Flights[index].plane_nob,
-         Flights[index].takeoff_time, Flights[index].land_time,
-         Flights[index].duration, Flights[index].capacity,
-         Flights[index].rem_ticket, Flights[index].status);
+  printf("%-8s %-8s %-8s %-8s %-7s %-7s %-8d %-6d %-6d %s\n",
+         flights[index].flight_nob, flights[index].origin,
+         flights[index].destination, flights[index].plane_nob,
+         flights[index].takeoff_time, flights[index].land_time,
+         flights[index].duration, flights[index].capacity,
+         flights[index].rem_ticket, flights[index].status);
 }
 
 int main(void) {
