@@ -1,6 +1,10 @@
 #include <stdio.h>
 #include <string.h>
 
+#ifdef _WIN32
+#include <windows.h>
+#endif
+
 #include "flight.h"
 
 Flight flights[MAX_FLIGHTS];
@@ -57,6 +61,12 @@ void print_flight(int index) {
 }
 
 int main(void) {
+#ifdef _WIN32
+  SetConsoleOutputCP(65001);
+  SetConsoleCP(65001);
+#endif
+
+
   init_flight();
 
   int choice;
